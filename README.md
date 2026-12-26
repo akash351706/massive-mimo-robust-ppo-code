@@ -1,7 +1,7 @@
-# Code, trained weights and results: joint precoding and rate selection for massive MIMO under CSI model mismatch
+# Code, trained weights and results: reinforcement learning from ACK/NACK feedback for joint robust precoding and MCS selection in massive MIMO systems
 
 Akash B, Srividhya R, Department of Electronics and Communication Engineering, Rajalakshmi Engineering College, Chennai, India.
-Code, trained weights and numerical results behind the figures and tables of the paper "What to learn from ACK/NACK feedback: Joint precoding and rate selection for massive MIMO under CSI model mismatch" (submitted).
+Code, trained weights and numerical results behind the figures and tables of the paper "Reinforcement learning from ACK/NACK feedback for joint robust precoding and MCS selection in massive MIMO systems" (submitted).
 
 - `code/cdppo.py`: simulator, precoders, policy, both training stages. `rel.py`: packet-error limit and wideband extension, tuned baselines.
   `learned.py`: multiplier network, unfolded robust WMMSE, mismatch cases. `gen3gpp.py`: 3GPP TR 38.901 channels (needs sionna-no-rt 2.2.1).
